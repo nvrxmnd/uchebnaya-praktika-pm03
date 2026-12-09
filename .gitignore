@@ -1,0 +1,18 @@
+# Временные файлы
+*.tmp
+*.temp
+*.bak
+*~
+
+# Системные файлы Windows
+Thumbs.db
+desktop.ini
+
+# Временные файлы редакторов
+.vscode/
+.idea/
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
